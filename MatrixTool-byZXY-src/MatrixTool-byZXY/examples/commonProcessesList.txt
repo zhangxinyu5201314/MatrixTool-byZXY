@@ -1,0 +1,51 @@
+# commonProcessesList.txt —— 进程选择器“隐藏系统进程”黑名单（示例）
+#
+# 用法：把本文件（或你自定义的同名文件）放在 MatrixTool-byZXY.exe 同目录。
+#   * 每行一个进程名（exe 名，不区分大小写）；# 开头为注释行；空行忽略。
+#   * 文件存在且至少有一条有效条目时，会【替换】工具内置的默认黑名单；
+#     文件不存在、读不到或没有有效条目时，自动使用内置默认黑名单，不报错。
+#   * 只影响“进程”页的显示，不影响枚举结果，也不影响“应用程序”/“窗口”页。
+#   * 修改后在选择器里点“刷新”即可重新读取（无需重启）。
+#
+# 下面是内置默认黑名单的一份参考（照抄到这里会得到同样的效果）：
+System
+System Idle Process
+Registry
+Memory Compression
+Secure System
+smss.exe
+csrss.exe
+wininit.exe
+winlogon.exe
+services.exe
+lsass.exe
+svchost.exe
+fontdrvhost.exe
+dwm.exe
+spoolsv.exe
+taskhostw.exe
+SearchIndexer.exe
+WmiPrvSE.exe
+MsMpEng.exe
+NisSrv.exe
+SecurityHealthService.exe
+SgrmBroker.exe
+LsaIso.exe
+sihost.exe
+ctfmon.exe
+RuntimeBroker.exe
+dllhost.exe
+conhost.exe
+BackgroundTaskHost.exe
+ApplicationFrameHost.exe
+ShellExperienceHost.exe
+StartMenuExperienceHost.exe
+TextInputHost.exe
+audiodg.exe
+SystemSettingsBroker.exe
+Widgets.exe
+WidgetService.exe
+
+# 自定义示例（取消注释即可生效；注意本文件一旦含有效条目就会替换内置默认，请把想保留的内置项也一并写上）：
+# MyLauncher.exe
+# SomeTrayHelper.exe

@@ -1,0 +1,81 @@
+{
+  "configVersion": 1,
+  "process": {
+    "name": "game.exe",
+    "module": "game.exe"
+  },
+  "matrix": {
+    "rows": 4,
+    "cols": 4,
+    "elementType": "float32",
+    "order": "row_major",
+    "mulSide": "row_vector",
+    "ignoreLastRow": false
+  },
+  "entity": {
+    "offset": {
+      "x": "0x0",
+      "y": "0x4",
+      "z": "0x8"
+    },
+    "stride": "0x2C",
+    "sources": [
+      {
+        "mode": "single",
+        "address": "game.exe+2B3C4D",
+        "count": 1
+      },
+      {
+        "mode": "array",
+        "address": "game.exe+300000",
+        "count": 8
+      }
+    ]
+  },
+  "screen": {
+    "auto": true,
+    "width": 1920,
+    "height": 1080
+  },
+  "overlay": {
+    "lineColor": {
+      "r": 255,
+      "g": 64,
+      "b": 64,
+      "a": 230
+    },
+    "thickness": 2.0,
+    "refreshIntervalMs": 16
+  },
+  "hotkeys": {
+    "enabled": true,
+    "previous": "Left",
+    "next": "Right",
+    "prevGroup": "Up",
+    "nextGroup": "Down",
+    "toggleLock": "F8"
+  },
+  "capture": {
+    "method": "wgc"
+  },
+  "import": {
+    "ctPreferRealAddress": true,
+    "csvAddressColumn": 0,
+    "lastFilePath": ""
+  },
+  "candidates": {
+    "addresses": [
+      "1D100119400",
+      "game.exe+1A2B3C"
+    ],
+    "activeIndex": 0
+  },
+  "ui": {
+    "pickerLastTab": 0
+  },
+  "plugin": {
+    "enabled": true,
+    "active": "builtin.antenna",
+    "extraDir": ""
+  }
+}

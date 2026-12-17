@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 示例：CT 文件导入。注意第 1 条 RealAddress 与 Address 故意不同，用来验证 ctPreferRealAddress 开关。 -->
+<CheatTable CheatEngineTableVersion="41">
+  <CheatEntries>
+    <CheatEntry>
+      <ID>0</ID>
+      <Description>"Matrix candidate 1 (default takes RealAddress)"</Description>
+      <LastState Value="3231" RealAddress="1D100119400"/>
+      <VariableType>4 Bytes</VariableType>
+      <Address>1D1001193F0</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>1</ID>
+      <Description>"Matrix candidate 2 (module + offset)"</Description>
+      <LastState Value="0" RealAddress="game.exe+1A2B3C"/>
+      <VariableType>4 Bytes</VariableType>
+      <Address>game.exe+1A2B3C</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>2</ID>
+      <Description>"Matrix candidate 3 (no RealAddress attribute)"</Description>
+      <LastState Value="0"/>
+      <VariableType>4 Bytes</VariableType>
+      <Address>7FF6A1B2C3D4</Address>
+    </CheatEntry>
+  </CheatEntries>
+</CheatTable>

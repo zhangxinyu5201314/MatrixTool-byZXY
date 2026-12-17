@@ -1,0 +1,5 @@
+﻿name,address,note
+candidate_a,1D100119400,"RealAddress-style absolute address"
+candidate_b,game.exe+1A2B3C,module plus offset
+"candidate,c",0x7FF6A1B2C3D4,"quoted field containing a comma"
+candidate_d,,empty address rows are skipped
