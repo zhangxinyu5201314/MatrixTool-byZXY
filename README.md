@@ -1,5 +1,5 @@
 # MatrixTool-byZXY
-
+QQ交流群：330864502
 > 矩阵验证 + 屏幕叠加工具 · x64 Win32 原生 C++17（无 MFC / Qt）
 >
 > 当前版本：**v1.1.0**（2026-12-17） · 插件 SDK：**v1.1**（`MT_SDK_ABI_VERSION = 1`）
